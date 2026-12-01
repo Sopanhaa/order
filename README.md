@@ -126,13 +126,6 @@ dotnet run
 | Loki | http://localhost:3100 |
 | Grafana | http://localhost:3000 |
 
-### pgAdmin Login
-
-- **Email:** `PGADMIN_DEFAULT_EMAIL` from `.env` (defaults to `admin@orderdev.com`)
-- **Password:** `PGADMIN_DEFAULT_PASSWORD` from `.env`
-
-Keep `.env` local and do not commit it; it contains passwords.
-
 ## API Endpoints
 
 | Method | Endpoint | Description |
