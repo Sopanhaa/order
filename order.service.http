@@ -1,0 +1,46 @@
+@orderService_HostAddress = http://localhost:5138
+@orderId = 1
+
+GET {{orderService_HostAddress}}/api/health
+Accept: application/json
+
+###
+
+GET {{orderService_HostAddress}}/api/orders
+Accept: application/json
+
+###
+
+GET {{orderService_HostAddress}}/api/orders/{{orderId}}
+Accept: application/json
+
+###
+
+POST {{orderService_HostAddress}}/api/orders
+Content-Type: application/json
+
+{
+  "customerName": "Alice Johnson",
+  "productName": "Laptop",
+  "quantity": 2,
+  "unitPrice": 1250.50
+}
+
+###
+
+PUT {{orderService_HostAddress}}/api/orders/{{orderId}}
+Content-Type: application/json
+
+{
+  "customerName": "Alice Johnson",
+  "productName": "Laptop",
+  "quantity": 3,
+  "unitPrice": 1200.25,
+  "status": "Processing"
+}
+
+###
+
+DELETE {{orderService_HostAddress}}/api/orders/{{orderId}}
+
+###

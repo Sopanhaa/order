@@ -1,0 +1,17 @@
+# .NET build output
+bin/
+obj/
+
+# Local secrets (the example file is intentionally tracked)
+.env
+
+# IDE and editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS files
+.DS_Store
+Thumbs.db
